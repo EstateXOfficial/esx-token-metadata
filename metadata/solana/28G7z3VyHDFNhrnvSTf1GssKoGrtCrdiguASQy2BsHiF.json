@@ -1,0 +1,17 @@
+{
+  "name": "EstateX (Wormhole)",
+  "symbol": "ESX",
+  "description": "ESX bridged from Base L2 via Wormhole",
+  "image": "https://raw.githubusercontent.com/EstateXOfficial/esx-token-metadata/main/assets/logo.png",
+  "external_url": "https://estatex.eu",
+  "attributes": [],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/EstateXOfficial/esx-token-metadata/main/assets/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}

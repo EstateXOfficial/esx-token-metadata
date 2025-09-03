@@ -1,0 +1,11 @@
+node_modules
+.DS_Store
+.env
+*.log
+*.local
+*.tmp
+*.swp
+/dist
+/scripts
+package.json
+package-lock.json
